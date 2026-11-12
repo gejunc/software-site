@@ -1,0 +1,15 @@
+# ---- 安装包（体积太大，应该放 GitHub Releases，不放仓库）----
+downloads/
+
+# ---- 本地截图与临时文件 ----
+.tmp/
+*.log
+*.bak
+
+# ---- 隧道工具（52 MB 的可执行文件，不必要进仓库）----
+tools/cloudflared.exe
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini
