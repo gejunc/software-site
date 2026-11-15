@@ -23,12 +23,14 @@ function renderHome() {
   const site = DATA.site;
   const list = DATA.softwares || [];
 
-  const totalLessons = 50;
+  // 统计数字按数据自动算，别写死——加软件时不用改这里
+  const winCount = list.filter((s) => (s.platforms || []).includes('Windows')).length;
+  const macCount = list.filter((s) => (s.platforms || []).includes('macOS')).length;
   const stats = [
     { n: String(list.length), label: '款软件' },
-    { n: String(totalLessons), label: '节课（C++ 课程）' },
-    { n: '100', label: '道练习题' },
-    { n: '100%', label: '离线可用' },
+    { n: String(winCount), label: '款支持 Windows' },
+    { n: String(macCount), label: '款支持 macOS' },
+    { n: '100%', label: '离线可用 · 不收集数据' },
   ];
 
   const cards = list.map((sw) => `
